@@ -1,0 +1,83 @@
+.card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: .75rem;
+    padding: 1.5rem;
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    transition: border-color .2s;
+}
+
+.card:hover {
+    border-color: var(--primary);
+}
+
+.tag {
+    padding: .15rem .6rem;
+    background: var(--soft);
+    color: var(--primary);
+    border-radius: 6px;
+    font-size: .8rem;
+    font-weight: 700;
+}
+
+.card h3 {
+    font-size: 1.15rem;
+}
+
+.card p {
+    flex: 1;
+    color: var(--muted);
+}
+
+.card button {
+    padding: 0;
+    background: none;
+    border: 0;
+    color: var(--primary);
+    font-weight: 700;
+}
+
+.card button:hover {
+    text-decoration: underline;
+}
+
+/* one accent per category */
+.card {
+    --accent: #3447d4;
+    --tint: #eef0fd;
+    border-top: 4px solid var(--accent);
+    transition: transform .2s, box-shadow .2s;
+}
+
+.card.creative {
+    --accent: #7c3aed;
+    --tint: #f3edff;
+}
+
+.card.communication {
+    --accent: #b45309;
+    --tint: #fef3e2;
+}
+
+.card.music {
+    --accent: #0f766e;
+    --tint: #e0f5f1;
+}
+
+.card:hover {
+    border-color: var(--accent);
+    transform: translateY(-4px);
+    box-shadow: 0 18px 35px -18px var(--accent);
+}
+
+.tag {
+    background: var(--tint);
+    color: var(--accent);
+}
+
+.card button {
+    color: var(--accent);
+}

@@ -1,0 +1,120 @@
+.hero {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 4rem;
+    align-items: center;
+}
+
+.hero h1 {
+    font-size: clamp(2.2rem, 5vw, 3.6rem);
+    font-weight: 800;
+}
+
+.hero p {
+    margin: 1.25rem 0 2rem;
+    max-width: 32rem;
+    color: var(--muted);
+    font-size: 1.1rem;
+}
+
+.actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .75rem;
+}
+
+.hero .btn.light {
+    background: #fff;
+    color: var(--ink);
+    border-color: var(--line);
+}
+
+.match {
+    padding: 1.5rem;
+    background: var(--soft);
+    border-radius: 16px;
+}
+
+.match figcaption {
+    margin-bottom: 1rem;
+    font-weight: 700;
+}
+
+.person {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    padding: 1.25rem;
+    margin-top: .75rem;
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+}
+
+.person>span {
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    width: 3rem;
+    height: 3rem;
+    border-radius: 50%;
+    background: var(--primary);
+    color: #fff;
+    font-weight: 700;
+}
+
+.person b,
+.person small {
+    display: block;
+}
+
+.person small {
+    color: var(--muted);
+    font-size: .9rem;
+}
+
+@media (max-width: 768px) {
+    .hero {
+        grid-template-columns: 1fr;
+        gap: 2.5rem;
+        padding-block: 3rem;
+    }
+}
+
+/* soft full-width backdrop */
+.hero {
+    position: relative;
+    isolation: isolate;
+    min-height: 78vh;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    top: 0;
+    bottom: 0;
+    left: calc(50% - 50vw);
+    right: calc(50% - 50vw);
+    background: radial-gradient(circle at 10% 20%, #dbeafe, transparent 45%), radial-gradient(circle at 90% 15%, #ede9fe, transparent 45%), radial-gradient(circle at 75% 95%, #ccfbf1, transparent 40%);
+}
+
+.match {
+    background: rgba(255, 255, 255, .65);
+    border: 1px solid #fff;
+    box-shadow: 0 30px 60px -25px rgba(52, 71, 212, .35);
+}
+
+.person:last-child {
+    margin-left: 1.5rem;
+}
+
+@media (max-width: 768px) {
+    .hero {
+        min-height: 0;
+    }
+
+    .person:last-child {
+        margin-left: 0;
+    }
+}

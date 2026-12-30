@@ -1,0 +1,37 @@
+.search {
+    display: block;
+    width: 100%;
+    max-width: 420px;
+    margin: 1.5rem 0 1rem;
+    padding: .75rem 1rem;
+    background: #fff;
+    border: 1px solid #94a3b8;
+    border-radius: 8px;
+}
+
+.tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .5rem;
+    margin-bottom: 2rem;
+}
+
+.tabs button {
+    padding: .4rem 1rem;
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+.tabs button.active {
+    background: var(--primary);
+    border-color: var(--primary);
+    color: #fff;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+    gap: 1.25rem;
+}
